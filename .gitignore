@@ -1,0 +1,25 @@
+# --- Java / Spring Boot ---
+target/
+*.class
+.settings/
+.classpath
+.project
+.idea/
+*.iml
+.vscode/
+*.log
+
+# --- Maven Wrapper ---
+!.mvn/wrapper/maven-wrapper.jar
+
+# --- Node / React Native ---
+node_modules/
+npm-debug.log
+yarn-error.log
+android/app/build/
+ios/Pods/
+.env
+
+# --- OS Specific ---
+.DS_Store
+Thumbs.db
